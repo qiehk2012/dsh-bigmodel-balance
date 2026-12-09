@@ -41,7 +41,7 @@ rows marked ambient; adding a provider manually in Settings overrides them.
 
 ## Install
 
-- From the plugin market: add this package's index URL under **Plugins → Discover → Add index source**, then install **Provider balance**.
+- From the plugin market: add `https://qiehk2012.github.io/dsh-bigmodel-balance/market/index.json` under **Plugins → Discover → Add index source**, then install **Provider balance**.
 - From npm: `npm i -g` is not required; DeepSeek Harness → Plugins → Add plugin → paste the npm spec `dsh-bigmodel-balance`.
 - From a local directory: Plugins → Add plugin → pick this directory.
 

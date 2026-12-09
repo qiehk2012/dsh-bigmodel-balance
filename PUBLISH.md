@@ -18,18 +18,15 @@ Verify:
 npm view dsh-bigmodel-balance version --registry=https://registry.npmjs.org
 ```
 
-## 2. Host the market index
+## 2. Market index (live)
 
-`market/index.json` is a validated `format: 1` plugin market index (checked with
-`parseMarketIndex`). Host it at any HTTPS URL without redirects, for example
-GitHub Pages or a raw gist:
+- Package: https://www.npmjs.com/package/dsh-bigmodel-balance
+- Repository: https://github.com/qiehk2012/dsh-bigmodel-balance
+- Index: https://qiehk2012.github.io/dsh-bigmodel-balance/market/index.json
 
-- https://<user>.github.io/<repo>/index.json
-- or `git` source: replace `source` in the version with
-  `{ "type": "git", "url": "https://github.com/<user>/<repo>.git", "commit": "<40-hex sha>" }`
-
-Users then open **Plugins → Discover → Add index source** and paste the URL;
-the plugin appears as **供应商余额 / Provider balance**.
+The index is served by GitHub Pages from `market/index.json` (branch `main`,
+root). Users open **Plugins → Discover → Add index source**, paste the index
+URL, and install **供应商余额 / Provider balance**.
 
 ## Before the next release
 
