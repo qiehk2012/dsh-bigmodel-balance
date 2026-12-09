@@ -33,10 +33,9 @@
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4KICA8dGl0bGU+UHJvdmlkZXIgYmFsYW5jZTwvdGl0bGU+CiAgPHJlY3QgeD0iNiIgeT0iMTQiIHdpZHRoPSI1MiIgaGVpZ2h0PSIzOCIgcng9IjgiIGZpbGw9IiMyNDdiYmYiLz4KICA8cmVjdCB4PSI2IiB5PSIxNCIgd2lkdGg9IjUyIiBoZWlnaHQ9IjEyIiByeD0iNiIgZmlsbD0iIzFhNWE5MSIvPgogIDxjaXJjbGUgY3g9IjMyIiBjeT0iMzYiIHI9IjEzIiBmaWxsPSIjZjRjNTQyIi8+CiAgPGNpcmNsZSBjeD0iMzIiIGN5PSIzNiIgcj0iMTMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2I5OGExMiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHBhdGggZD0iTTI2IDI4bDYgOCA2LTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzZiNGUwMCIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0zMiAzNnY4IiBzdHJva2U9IiM2YjRlMDAiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8Y2lyY2xlIGN4PSIxNCIgY3k9IjQ2IiByPSIyLjQiIGZpbGw9IiNkNmU5ZjgiLz4KPC9zdmc+Cg==",
       "author": "wittinmac",
-      "homepage": "https://github.com/<your-org>/dsh-bigmodel-balance",
+      "homepage": "https://github.com/qiehk2012/dsh-bigmodel-balance",
       "repository": {
-        "url": "https://github.com/<your-org>/dsh-bigmodel-balance",
-        "directory": "dsh-provider-balance"
+        "url": "https://github.com/qiehk2012/dsh-bigmodel-balance"
       },
       "metadata": {
         "category": "tools",
