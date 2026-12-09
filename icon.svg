@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Provider balance</title>
+  <rect x="6" y="14" width="52" height="38" rx="8" fill="#247bbf"/>
+  <rect x="6" y="14" width="52" height="12" rx="6" fill="#1a5a91"/>
+  <circle cx="32" cy="36" r="13" fill="#f4c542"/>
+  <circle cx="32" cy="36" r="13" fill="none" stroke="#b98a12" stroke-width="2"/>
+  <path d="M26 28l6 8 6-8" fill="none" stroke="#6b4e00" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M32 36v8" stroke="#6b4e00" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="14" cy="46" r="2.4" fill="#d6e9f8"/>
+</svg>

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Provider balance",
+    "description": "Shows the remaining balance of your LLM provider accounts (DeepSeek, SiliconFlow, OpenRouter, StepFun) on a chip in the composer dock, with a card panel, auto refresh, and per-provider API keys stored in the local credential store.",
+    "detail": "docs/DETAIL.md"
+  }
+}

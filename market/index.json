@@ -1,0 +1,68 @@
+{
+  "format": 1,
+  "title": {
+    "zh": "BigModel 工具集",
+    "en": "BigModel tools"
+  },
+  "description": {
+    "zh": "面向 DeepSeek Harness 的插件索引",
+    "en": "Plugin index for DeepSeek Harness"
+  },
+  "metadata": {
+    "categories": {
+      "tools": {
+        "title": {
+          "zh": "工具",
+          "en": "Tools"
+        }
+      }
+    },
+    "labels": {},
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "dsh-bigmodel-balance",
+      "title": {
+        "zh": "供应商余额",
+        "en": "Provider balance"
+      },
+      "description": {
+        "zh": "在输入框 dock 条显示当前选中模型厂商的剩余余额（DeepSeek、SiliconFlow、OpenRouter、StepFun），自动识别已有 API Key，Key 存本地凭据库",
+        "en": "Shows the remaining balance of the model provider your session selected (DeepSeek, SiliconFlow, OpenRouter, StepFun) on a composer-dock chip; detects existing keys, stores them locally"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4KICA8dGl0bGU+UHJvdmlkZXIgYmFsYW5jZTwvdGl0bGU+CiAgPHJlY3QgeD0iNiIgeT0iMTQiIHdpZHRoPSI1MiIgaGVpZ2h0PSIzOCIgcng9IjgiIGZpbGw9IiMyNDdiYmYiLz4KICA8cmVjdCB4PSI2IiB5PSIxNCIgd2lkdGg9IjUyIiBoZWlnaHQ9IjEyIiByeD0iNiIgZmlsbD0iIzFhNWE5MSIvPgogIDxjaXJjbGUgY3g9IjMyIiBjeT0iMzYiIHI9IjEzIiBmaWxsPSIjZjRjNTQyIi8+CiAgPGNpcmNsZSBjeD0iMzIiIGN5PSIzNiIgcj0iMTMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2I5OGExMiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHBhdGggZD0iTTI2IDI4bDYgOCA2LTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzZiNGUwMCIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0zMiAzNnY4IiBzdHJva2U9IiM2YjRlMDAiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8Y2lyY2xlIGN4PSIxNCIgY3k9IjQ2IiByPSIyLjQiIGZpbGw9IiNkNmU5ZjgiLz4KPC9zdmc+Cg==",
+      "author": "wittinmac",
+      "homepage": "https://github.com/<your-org>/dsh-bigmodel-balance",
+      "repository": {
+        "url": "https://github.com/<your-org>/dsh-bigmodel-balance",
+        "directory": "dsh-provider-balance"
+      },
+      "metadata": {
+        "category": "tools",
+        "keywords": [
+          "balance",
+          "deepseek",
+          "openrouter",
+          "siliconflow",
+          "stepfun",
+          "usage"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1796805706,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1"
+          }
+        }
+      ]
+    }
+  ]
+}

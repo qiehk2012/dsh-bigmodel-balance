@@ -1,0 +1,48 @@
+{
+  "name": "dsh-bigmodel-balance",
+  "version": "0.1.0",
+  "description": "Show the remaining balance of your LLM provider accounts (DeepSeek, SiliconFlow, OpenRouter, StepFun) in the DeepSeek Harness composer dock.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "balance",
+    "provider",
+    "usage",
+    "deepseek",
+    "siliconflow",
+    "openrouter",
+    "stepfun"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-connection"
+      ]
+    }
+  }
+}
